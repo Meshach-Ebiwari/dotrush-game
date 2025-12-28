@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537377519814",
+    "project_id": "dotrush-4a437",
+    "storage_bucket": "dotrush-4a437.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537377519814:android:d103ea76e74b9fab207fc7",
+        "android_client_info": {
+          "package_name": "com.dotrush.game.dotrush"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxdnMg_fbaKxPJGKG9eAqUsjAW5oIjGao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
